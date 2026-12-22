@@ -1,10 +1,9 @@
 let canvas;
-let ctx;
-let character = new Character();
+let world;
 
 function init() {
+  world = new World(canvas);
   canvas = document.getElementById(`canvas`);
-  ctx = canvas.getContext(`2d`);
 
-  console.log(`my character is`, character);
+  console.log(`my character is`, world.character);
 }
